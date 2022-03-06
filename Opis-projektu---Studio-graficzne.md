@@ -25,6 +25,3 @@
 7. Ustawienia
 * Zmiana awataru
 * Wyłączanie lub włączanie dźwięku
-
-Wstępny wygląd aplikacji:
-![](file:///C:/Users/Hp%20An-101nw/Desktop/Pliki/Studia/SEM%204/p2.png)
