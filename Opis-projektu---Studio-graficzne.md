@@ -1,6 +1,6 @@
 **Skład grupy:** Aleksandra Stopka, Katarzyna Kapusta
 
-**Temat/Tytuł projektu:** Studio graficzne
+**Tytuł projektu:** Studio graficzne
 	
 **Rodzaj aplikacji:** desktopowa/mobilna
 	
