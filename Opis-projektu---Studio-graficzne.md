@@ -4,7 +4,7 @@
 	
 **Rodzaj aplikacji:** desktopowa/mobilna
 	
-**Języki programowania i użyte technologie:** C#, Unity/Java, JavaFX
+**Języki programowania i użyte technologie:** C#, Unity/Java, JavaFX/Android studio
 	
 **Opis funkcjonalności:**
 1. Zakładanie konta
