@@ -2,9 +2,9 @@
 
 **Tytuł projektu:** Studio graficzne
 	
-**Rodzaj aplikacji:** desktopowa/mobilna
+**Rodzaj aplikacji:** mobilna
 	
-**Języki programowania i użyte technologie:** C#, Unity/Java, JavaFX/Android studio
+**Języki programowania i użyte technologie:** Java, Android studio
 	
 **Opis funkcjonalności:**
 1. Zakładanie konta
@@ -25,3 +25,5 @@
 7. Ustawienia
 * Zmiana awataru
 * Wyłączanie lub włączanie dźwięku
+Szkic:
+![](https://imgur.com/a/NiQfLh3)
