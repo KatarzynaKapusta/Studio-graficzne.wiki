@@ -26,4 +26,4 @@
 * Zmiana awataru
 * Wyłączanie lub włączanie dźwięku
 Szkic:
-![](https://imgur.com/gallery/6LP1Tcy)
+![p2](https://user-images.githubusercontent.com/101043291/158081067-50fb4039-76a5-427a-a2dc-89c9673fdb66.png)
